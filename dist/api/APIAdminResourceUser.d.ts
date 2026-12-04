@@ -6,9 +6,11 @@ import { APIResourceDeviceSessionStandalone } from './APIResourceDeviceSessionSt
 import { CollectionQueryParams, NoQueryParams } from './models/HTTP';
 import { License } from './models/License';
 import { Role, RoleData, RoleParams } from './models/Role';
-import { User } from './models/User';
+import { User, UserConfirmDeletionData } from './models/User';
 export declare class APIAdminResourceUser extends APIResource<User> {
     constructor(parent: APIAdminResource, id: number);
+    remove(): APIResource<User, NoQueryParams, void>;
+    confirmDeletion(): APIResource<User, NoQueryParams, UserConfirmDeletionData>;
     disable(): APIResource<User, NoQueryParams, void>;
     enable(): APIResource<User, NoQueryParams, void>;
     licenses(): APIList<License, CollectionQueryParams, void>;
