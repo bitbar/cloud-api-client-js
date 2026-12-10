@@ -95,5 +95,9 @@
   "jest": {
     "preset": "ts-jest",
     "testEnvironment": "node"
+  },
+  "allowScripts": {
+    "core-js": false,
+    "fsevents": false
   }
 }
