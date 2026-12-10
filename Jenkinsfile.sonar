@@ -6,7 +6,7 @@ import com.bitbar.Config
 node('npm && chromium && docker') {
     ansiColor('xterm') {
         // Define NVM_DIR and source nvm.sh once
-        def nvmSetup = 'export NVM_DIR="$HOME/.nvm" && [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"' 
+        def nvmSetup = 'export NVM_DIR="$HOME/.nvm" && [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"'
 
         stage('Checkout') {
             git([
