@@ -90,7 +90,8 @@
     "serialize-javascript": "^7.0.5",
     "brace-expansion": "^2.1.4",
     "js-yaml": "^4.3.0",
-    "follow-redirects": "^1.16.2"
+    "follow-redirects": "^1.16.2",
+    "cross-spawn": "7.1.2"
   },
   "jest": {
     "preset": "ts-jest",
