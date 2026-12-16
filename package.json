@@ -84,7 +84,7 @@
   },
   "overrides": {
     "@humanfs/node": "^0.16.8",
-    "glob": "^9.0.0",
+    "glob": "15.0.5",
     "diff": "4.0.4",
     "markdown-it": "14.3.3",
     "serialize-javascript": "^7.0.5",
