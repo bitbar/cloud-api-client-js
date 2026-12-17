@@ -84,13 +84,14 @@
   },
   "overrides": {
     "@humanfs/node": "^0.16.8",
-    "glob": "^9.0.0",
+    "glob": "15.0.5",
     "diff": "4.0.4",
     "markdown-it": "14.3.3",
     "serialize-javascript": "^7.0.5",
     "brace-expansion": "^2.1.4",
     "js-yaml": "^4.3.0",
-    "follow-redirects": "^1.16.2"
+    "follow-redirects": "^1.16.2",
+    "cross-spawn": "7.1.2"
   },
   "jest": {
     "preset": "ts-jest",
