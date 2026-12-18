@@ -58,17 +58,12 @@ function getBabel() {
       [
         '@babel/env',
         {
-          useBuiltIns: 'entry',
-          corejs: 3,
           modules: false
         }
       ]
     ],
     plugins: [
-      '@babel/plugin-transform-runtime',
-      {
-        corejs: 3
-      }
+      '@babel/plugin-transform-runtime'
     ]
   });
 }
