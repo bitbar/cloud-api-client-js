@@ -53,6 +53,33 @@ describe('APIAdminResourceUser', () => {
     expect((<any>service).requestConfig.method).toEqual('POST');
   });
 
+  describe('@remove', () => {
+    it('should initialize proper endpoint path', () => {
+      const call = service.remove();
+      expect(call).toBeInstanceOf(APIResource);
+      expect(call.toUrl()).toEqual(`${baseUrl}`);
+      expect((<any>call).requestConfig.method).toEqual('DELETE');
+    });
+  });
+
+  describe('@confirmDeletion', () => {
+    it('should initialize proper endpoint path', () => {
+      const call = service.confirmDeletion();
+      expect(call).toBeInstanceOf(APIResource);
+      expect(call.toUrl()).toEqual(`${baseUrl}/confirm-deletion`);
+      expect((<any>call).requestConfig.method).toEqual('POST');
+    });
+
+    it('should allow setting email and confirmationToken as data', () => {
+      const data = {
+        email: 'user@example.com',
+        confirmationToken: 'abc123'
+      };
+      const call = service.confirmDeletion().data(data);
+      expect((<any>call).requestConfig.data).toEqual(data);
+    });
+  });
+
   describe('@disable', () => {
     it('should initialize proper endpoint path', () => {
       const call = service.disable();

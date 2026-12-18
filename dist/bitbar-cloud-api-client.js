@@ -966,6 +966,12 @@
           super(parent);
           this.push('admin', 'users', id);
       }
+      remove() {
+          return new APIResource(this).delete();
+      }
+      confirmDeletion() {
+          return new APIResource(this).push('confirm-deletion').post();
+      }
       disable() {
           return new APIResource(this).push('disable');
       }
