@@ -66,3 +66,7 @@ export interface UserRecoveryQueryParams extends QueryParams {
 export type MarkAccountOwnerData = {
     value: boolean;
 };
+export type UserConfirmDeletionData = {
+    email: string;
+    confirmationToken: string;
+};

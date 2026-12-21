@@ -7,7 +7,7 @@ import {NonRequestable} from './decorators/NonRequestable';
 import {CollectionQueryParams, NoData, NoQueryParams} from './models/HTTP';
 import {License} from './models/License';
 import {Role, RoleData, RoleParams} from './models/Role';
-import {User} from './models/User';
+import {User, UserConfirmDeletionData} from './models/User';
 
 
 @NonRequestable
@@ -23,6 +23,15 @@ export class APIAdminResourceUser extends APIResource<User> {
 
     super(parent);
     this.push('admin', 'users', id);
+  }
+
+  // /admin/users/{id}
+  remove() {
+    return new APIResource<User, NoQueryParams, NoData>(this).delete();
+  }
+
+  confirmDeletion() {
+    return new APIResource<User, NoQueryParams, UserConfirmDeletionData>(this).push('confirm-deletion').post();
   }
 
   // /admin/users/{id}/disable

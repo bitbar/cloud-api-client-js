@@ -62,7 +62,6 @@ export interface LoginData {
   password: string;
 }
 
-
 export type UserPasswordData = {
   key: string;
   password: string;
@@ -78,4 +77,9 @@ export interface UserRecoveryQueryParams extends QueryParams {
 
 export type MarkAccountOwnerData = {
   value: boolean;
+}
+
+export type UserConfirmDeletionData = {
+  email: string;
+  confirmationToken: string;
 }
