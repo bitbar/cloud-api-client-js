@@ -34,7 +34,9 @@ export class APIListFiles extends APIList<UserFile, FilesQueryParams, FileData |
   }
 
   private nodeUpload(file: UploadObj): this {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load Node-only dependency inside the upload path.
     const fs = require('fs');
+    // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load Node-only dependency inside the upload path.
     const FormData = require('form-data');
     const form = new FormData();
     form.append('file', fs.createReadStream(file.dir + '/' + file.filename), {
