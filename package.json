@@ -1,6 +1,6 @@
 {
   "name": "@bitbar/cloud-api-client",
-  "version": "1.7.9",
+  "version": "1.7.10",
   "description": "Bitbar Cloud API Client for JavaScript",
   "main": "dist/bitbar-cloud-api-client.min.js",
   "types": "dist/index.d.ts",
@@ -43,60 +43,64 @@
     "access": "public"
   },
   "devDependencies": {
-    "@babel/cli": "^7.29.7",
-    "@babel/core": "^7.29.16",
-    "@babel/plugin-transform-runtime": "^7.29.7",
-    "@babel/preset-env": "^7.29.14",
+    "@babel/core": "^7.29.21",
+    "@babel/plugin-transform-runtime": "^7.29.20",
+    "@babel/preset-env": "^7.29.20",
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
-    "@rollup/plugin-babel": "^7.2.0",
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-json": "^6.1.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
-    "@rollup/plugin-terser": "^1.0.2",
+    "@rollup/plugin-babel": "^7.2.1",
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-json": "^6.2.0",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@rollup/plugin-terser": "^1.1.0",
     "@types/jest": "^30.0.0",
     "@types/lodash": "^4.17.28",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/qs": "^6.15.1",
-    "@typescript-eslint/eslint-plugin": "^8.3.0",
-    "@typescript-eslint/parser": "^8.3.0",
-    "eslint": "10.16.0",
-    "globals": "^17.15.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
+    "eslint": "10.17.0",
+    "globals": "^17.15.1",
     "jest": "^30.5.2",
-    "rollup": "^4.69.2",
+    "rollup": "^5.2.1",
     "rollup-plugin-delete": "^3.0.2",
     "rollup-plugin-typescript2": "^0.37.0",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "ts-node": "^10.7.0",
     "tslib": "^2.9.1",
     "typedoc": "0.28.20",
     "typedoc-github-theme": "^0.4.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.79.0"
   },
   "dependencies": {
-    "@babel/runtime": "^7.29.16",
-    "axios": "^1.21.1",
-    "form-data": "^4.0.6",
+    "@babel/runtime": "^7.29.20",
+    "axios": "^1.23.0",
+    "form-data": "^4.0.7",
     "lodash": "^4.18.1",
     "node-abort-controller": "^3.1.1",
-    "qs": "^6.17.1"
+    "qs": "^6.17.2"
   },
   "overrides": {
     "@humanfs/node": "^0.16.8",
-    "glob": "^9.0.0",
     "diff": "4.0.4",
+    "follow-redirects": "^1.16.2",
+    "glob": "15.0.14",
+    "js-yaml": "^4.3.0",
     "markdown-it": "14.3.3",
     "serialize-javascript": "^7.0.5",
-    "js-yaml": "^4.3.0",
-    "follow-redirects": "^1.16.2"
+    "semver@^5.6.0": "5.7.3",
+    "semver@^6.3.1": "6.3.2",
+    "semver@^7.5.4": "7.8.6",
+    "test-exclude": {
+      "minimatch": "11.0.31"
+    }
   },
   "jest": {
     "preset": "ts-jest",
     "testEnvironment": "node"
   },
   "allowScripts": {
-    "core-js": false,
-    "fsevents": false
+    "@parcel/watcher@2.6.0": false
   }
 }
